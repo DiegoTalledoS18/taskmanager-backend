@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+@CrossOrigin(origins = "http://localhost:5173")
 @RestController//anotacion restcontroller para exponer el controlador api
 @RequestMapping("/api/tasks")//ruta expuesta
 @RequiredArgsConstructor // crea automáticamente el constructor para final fields
